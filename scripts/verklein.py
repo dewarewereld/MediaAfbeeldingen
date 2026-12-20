@@ -14,7 +14,8 @@ def get(url):
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 
-def compress(data):
+def compress(data, target=None):
+    target = target or TARGET
     img = Image.open(io.BytesIO(data))
     if img.mode in ("RGBA", "LA", "P"):
         img = img.convert("RGBA")
@@ -28,7 +29,7 @@ def compress(data):
     for q in range(82, 49, -4):
         buf = io.BytesIO()
         img.save(buf, "JPEG", quality=q, optimize=True, progressive=True)
-        if buf.tell() <= TARGET:
+        if buf.tell() <= target:
             break
     return buf.getvalue(), q, img.size
 
@@ -56,10 +57,11 @@ def main():
                 title = meta.get("title", {}).get("rendered", "")
             data = get(src)
             size = len(data)
-            if size <= LIMIT:
+            inline = mid.startswith("inl")  # inline-afbeeldingen: altijd verwerken, onder 150 KB
+            if size <= LIMIT and not inline:
                 rows.append([mid, title, src, size, "", "", "overgeslagen (al klein genoeg)"])
                 continue
-            new, q, dims = compress(data)
+            new, q, dims = compress(data, 145 * 1024 if inline else None)
             slug = meta.get("slug") or str(mid)
             name = f"{mid}-{slug}"[:80] + ".jpg"
             with open(os.path.join(OUT, name), "wb") as f:

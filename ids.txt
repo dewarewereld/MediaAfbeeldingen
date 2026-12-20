@@ -1,2 +1,18 @@
-18267 https://de-ware-wereld.com/wp-content/uploads/2026/12/1797365256041.jpg
-18268 https://de-ware-wereld.com/wp-content/uploads/2026/12/1797365200086.jpg
+# NASA-serie inline afbeeldingen (Wikimedia Commons), 20 dec 2026
+inl01 https://commons.wikimedia.org/wiki/Special:FilePath/Walt_Disney_and_Dr._Wernher_von_Braun_-_GPN-2000-000060.jpg?width=1200
+inl02 https://commons.wikimedia.org/wiki/Special:FilePath/Nick_Hague_during_spacewalk_training_at_Neutral_Buoyancy_Lab.jpg?width=1200
+inl03 https://commons.wikimedia.org/wiki/Special:FilePath/Buzz_Aldrin%27s_bootprint_on_the_Moon%2C_AS11-40-5877.jpg?width=1200
+inl04 https://commons.wikimedia.org/wiki/Special:FilePath/AS11-40-5903_-_Buzz_Aldrin_by_Neil_Armstrong_%28full_frame%29.jpg?width=1200
+inl05 https://commons.wikimedia.org/wiki/Special:FilePath/STS-129_Neutral_Buoyancy_Laboratory_Training_1.jpg?width=1200
+inl06 https://commons.wikimedia.org/wiki/Special:FilePath/Guion_Bluford_Experiences_Weightlessness_on_the_KC-135_-_GPN-2002-000148.jpg?width=1200
+inl07 https://commons.wikimedia.org/wiki/Special:FilePath/STS-3_landing.jpg?width=1200
+inl08 https://commons.wikimedia.org/wiki/Special:FilePath/Gulfstream_II_-_Shuttle_Training_Aircraft_N945NA.jpg?width=1200
+inl09 https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9_Kuipers_aboard_the_ISS.jpg?width=1200
+inl10 https://commons.wikimedia.org/wiki/Special:FilePath/The_Earth_seen_from_Apollo_17.jpg?width=1200
+inl11 https://commons.wikimedia.org/wiki/Special:FilePath/Earth_Western_Hemisphere.jpg?width=1200
+inl12 https://commons.wikimedia.org/wiki/Special:FilePath/NASA_Captures_%27EPIC%27_Earth_Image_%2819239278833%29.jpg?width=1200
+inl13 https://commons.wikimedia.org/wiki/Special:FilePath/Rovers_Red_and_Black_at_Houghton_Crater_Devon_Island_Canada.jpg?width=1200
+inl14 https://commons.wikimedia.org/wiki/Special:FilePath/PIA19912-MarsCuriosityRover-MountSharp-20151002.jpg?width=1200
+inl15 https://commons.wikimedia.org/wiki/Special:FilePath/PIA16204-MarsCuriosityRover-Rocknest-20120928.jpg?width=1200
+inl16 https://commons.wikimedia.org/wiki/Special:FilePath/Elon_Musk%27s_Tesla_Roadster_%2840110297852%29.jpg?width=1200
+inl17 https://commons.wikimedia.org/wiki/Special:FilePath/NASA_Neutral_Buoyancy_Laboratory_control_area.jpg?width=1200
